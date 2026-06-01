@@ -1,0 +1,14 @@
+# Raw heavy data files
+data/raw/
+
+# Virtual environments
+.venv/
+venv/
+
+# Python/Jupyter cache
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Local database file, can be recreated
+database/patents.db
